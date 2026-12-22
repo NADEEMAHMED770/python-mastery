@@ -1,0 +1,40 @@
+Project goal
+Build a program that takes students' marks, calculates their percentage and grade, and displays their result.
+Requirements
+Your program should:
+1. Ask the student to enter their name.
+2. Ask for marks obtained.
+3. Ask for total marks.
+4. Check that the marks are valid.
+   - Marks cannot be negative.
+   - Obtained marks cannot exceed total marks.
+   - Total marks must be greater than zero.
+5. Calculate the percentage.
+6. Assign a grade based on the percentage.
+7. Display a complete result.
+Example output
+===== UNIVERSITY GRADE CALCULATOR =====
+
+Student Name: Nadeem Ahmed
+Obtained Marks: 425
+Total Marks: 500
+Percentage: 85.0%
+Grade: A
+
+=======================================
+
+
+Suggested grading system
+Percentage	Grade
+90–100%	A+
+80–89%	A
+70–79%	B
+60–69%	C
+50–59%	D
+Below 50%	F
+Rules
+- Write the code independently.
+- Use functions only if you already know how to use them; they are not required yet.
+- Handle invalid inputs.
+- Don't copy solutions from AI or the internet.
+- Test your program with different marks.

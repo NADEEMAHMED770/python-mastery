@@ -1,0 +1,39 @@
+Task: Student Academic Profile Generator
+Build a Python program that creates and displays a student's academic profile.
+Requirements
+Your program should:
+1. Store a student's:
+   - Name
+   - Age
+   - Semester
+   - CGPA
+   - Enrollment status (True or False)
+2. Ask the user to enter at least two pieces of information.
+3. Use the correct data types, such as str, int, float and bool.
+4. Convert user input into the correct data types where needed.
+5. Check that at least one input is valid (for example, CGPA must be between 0 and 4).
+6. Display all student information in a clean and readable format.
+7. Display the data type of each variable.
+Example output
+===== STUDENT ACADEMIC PROFILE =====
+
+Name: Nadeem Ahmed
+Age: 19
+Semester: 4
+CGPA: 3.58
+Enrolled: True
+
+===== DATA TYPES =====
+
+Name: <class 'str'>
+Age: <class 'int'>
+Semester: <class 'int'>
+CGPA: <class 'float'>
+Enrolled: <class 'bool'>
+
+
+Rules
+- Write the code yourself.
+- Don't copy a solution from the internet or AI.
+- You can use your own approach.
+- Make sure your program works correctly.
